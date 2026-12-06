@@ -1,0 +1,347 @@
+{
+ "project": "LIGHTHOUSE",
+ "subtitle": "Concept · Mô hình 3D tương tác",
+ "voice": {
+  "edge": "vi-VN-HoaiMyNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz"
+ },
+ "note": "Sửa câu chữ ở mục 'lines' rồi chạy TAO_GIONG_DOC.bat. Chỉ những câu bị sửa mới được tạo lại.",
+ "floors": [
+  {
+   "id": "ALL",
+   "label": "Toàn bộ",
+   "z": null,
+   "key": "floor_ALL",
+   "sub": "Toàn cảnh công trình"
+  },
+  {
+   "id": "B1F",
+   "label": "Hầm 1",
+   "z": -3.52,
+   "key": "floor_B1F",
+   "sub": "Nhà hàng & sân trong"
+  },
+  {
+   "id": "1F",
+   "label": "Tầng 1",
+   "z": -0.37,
+   "key": "floor_1F",
+   "sub": "Cà phê & quầy bar"
+  },
+  {
+   "id": "MEZZ",
+   "label": "Lửng",
+   "z": 3.76,
+   "key": "floor_MEZZ",
+   "sub": "Phòng ăn cửa vòm"
+  },
+  {
+   "id": "2F",
+   "label": "Tầng 2",
+   "z": 6.48,
+   "key": "floor_2F",
+   "sub": "Phòng ngủ & phòng đọc"
+  },
+  {
+   "id": "3F",
+   "label": "Tầng 3",
+   "z": 9.63,
+   "key": "floor_3F",
+   "sub": "Bếp, phòng thờ & phòng ngủ"
+  },
+  {
+   "id": "PHL",
+   "label": "Thượng",
+   "z": 12.78,
+   "key": "floor_PHL",
+   "sub": "Nhà kính trên mái"
+  }
+ ],
+ "tour": [
+  {
+   "scene": "Per.01",
+   "key": "s01",
+   "title": "Phối cảnh góc phố",
+   "floor": "ALL",
+   "image": true
+  },
+  {
+   "scene": "Per.02",
+   "key": "s02",
+   "title": "Các tầng xếp chồng",
+   "floor": "ALL",
+   "image": true
+  },
+  {
+   "scene": "Per.03",
+   "key": "s03",
+   "title": "Mở ra cảnh quan",
+   "floor": "ALL",
+   "image": true
+  },
+  {
+   "scene": "Terrace.01",
+   "key": "s04",
+   "title": "Sân hiên & tường cây",
+   "floor": "ALL",
+   "image": true
+  },
+  {
+   "scene": "B1F_Restaurant.01",
+   "key": "s05",
+   "title": "Nhà hàng & sân trong",
+   "floor": "B1F",
+   "image": true
+  },
+  {
+   "scene": "B1F_Restaurant.03",
+   "key": "s06",
+   "title": "Không gian ăn chính",
+   "floor": "B1F",
+   "image": true
+  },
+  {
+   "scene": "B1F_Restaurant.05",
+   "key": "s07",
+   "title": "Quầy bar tường gạch",
+   "floor": "B1F",
+   "image": true
+  },
+  {
+   "scene": "B1F_Toilet",
+   "key": "s08",
+   "title": "Vệ sinh tầng hầm",
+   "floor": "B1F",
+   "image": true
+  },
+  {
+   "scene": "1F.01",
+   "key": "s09",
+   "title": "Quầy bar thông tầng",
+   "floor": "1F",
+   "image": true
+  },
+  {
+   "scene": "1F.02",
+   "key": "s10",
+   "title": "Khoảng thông tầng",
+   "floor": "1F",
+   "image": true
+  },
+  {
+   "scene": "1F.03",
+   "key": "s11",
+   "title": "Góc lounge",
+   "floor": "1F",
+   "image": true
+  },
+  {
+   "scene": "Mezz.01",
+   "key": "s12",
+   "title": "Phòng ăn cửa vòm",
+   "floor": "MEZZ",
+   "image": true
+  },
+  {
+   "scene": "2F_Corridor",
+   "key": "s13",
+   "title": "Hành lang tầng 2",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_MB.01",
+   "key": "s14",
+   "title": "Phòng ngủ chính",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_PR.01",
+   "key": "s15",
+   "title": "Phòng tắm riêng",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_P R.02",
+   "key": "s16",
+   "title": "Khu tắm vách kính",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_BR01",
+   "key": "s17",
+   "title": "Phòng ngủ 2",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_Studyroom",
+   "key": "s18",
+   "title": "Phòng đọc sách",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "2F_Pantry.01",
+   "key": "s19",
+   "title": "Pantry & giặt sấy",
+   "floor": "2F",
+   "image": true
+  },
+  {
+   "scene": "3F_Corridor",
+   "key": "s20",
+   "title": "Hành lang tầng 3",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_DK.01",
+   "key": "s21",
+   "title": "Bếp & phòng ăn",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_Prayer Room",
+   "key": "s22",
+   "title": "Phòng thờ",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_BR.01",
+   "key": "s23",
+   "title": "Phòng ngủ tầng 3",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_BR.02",
+   "key": "s24",
+   "title": "Góc đọc sách",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_WR.01",
+   "key": "s25",
+   "title": "Phòng rượu & tiếp khách",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_Toilet",
+   "key": "s26",
+   "title": "Vệ sinh tầng 3",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "3F_Bathroom",
+   "key": "s27",
+   "title": "Phòng tắm tầng 3",
+   "floor": "3F",
+   "image": true
+  },
+  {
+   "scene": "PHL.01",
+   "key": "s28",
+   "title": "Nhà kính trên mái",
+   "floor": "PHL",
+   "image": true
+  },
+  {
+   "scene": "PHL.02",
+   "key": "s29",
+   "title": "Hiên tầng thượng",
+   "floor": "PHL",
+   "image": true
+  },
+  {
+   "scene": "SEC A-A",
+   "key": "s30",
+   "title": "Mặt cắt phối cảnh",
+   "floor": "ALL",
+   "image": true
+  }
+ ],
+ "lines": {
+  "welcome": "Xin chào, chào mừng bạn đến với mô hình BIM tương tác của LightHouse, công trình kết hợp nhà hàng, quán cà phê và không gian sống. Toàn bộ cấu kiện đã được đo đạc từ file SketchUp. Bạn chỉ cần di chuột lên bất kỳ vật thể nào, mình sẽ giới thiệu ngay. Bấm vào để xem kích thước và bản vẽ chi tiết. Hãy thư giãn và khám phá nhé!",
+  "tour_start": "Chuyến tham quan bắt đầu. Mình sẽ dẫn bạn đi qua ba mươi góc nhìn của công trình. Bạn có thể bấm vào màn hình bất cứ lúc nào để dừng lại và tự khám phá.",
+  "tour_end": "Chuyến tham quan đến đây là kết thúc. Cảm ơn bạn đã đồng hành cùng LightHouse. Giờ hãy tự do khám phá: chọn từng tầng, bật chế độ ban đêm, hoặc đi bộ bên trong công trình nhé.",
+  "help": "Hướng dẫn nhanh. Kéo chuột trái để xoay, chuột phải để di chuyển, cuộn chuột để phóng to. Di chuột lên vật thể để nghe giới thiệu, bấm để xem kích thước, bấm đúp để bay tới. Danh sách bên trái có các không gian kèm ảnh render, và các nhóm cấu kiện.",
+  "walk": "Chế độ đi bộ. Dùng phím W A S D hoặc các phím mũi tên để di chuyển, kéo chuột để nhìn xung quanh. Giữ Shift để đi nhanh hơn, bấm Esc để thoát.",
+  "night": "Trời đã tối. Đèn trong nhà bật sáng, và nhà kính trên mái trở thành ngọn đèn của LightHouse.",
+  "day": "Trời sáng rồi. Ánh sáng tự nhiên giúp bạn nhìn rõ vật liệu và màu sắc của từng không gian.",
+  "compare": "Kéo thanh trượt để so sánh mô hình ba chiều với hình ảnh của cùng góc nhìn.",
+  "floor_ALL": "Toàn cảnh công trình LightHouse, từ tầng hầm đến nhà kính trên mái.",
+  "floor_B1F": "Tầng hầm một: nhà hàng, quầy bar và khoảng sân trong trồng cây xanh.",
+  "floor_1F": "Tầng một: quán cà phê với quầy bar thông tầng và góc lounge.",
+  "floor_MEZZ": "Tầng lửng: phòng ăn với dãy cửa vòm nhìn ra phố.",
+  "floor_2F": "Tầng hai: phòng ngủ chính, phòng ngủ phụ, phòng đọc sách và khu pantry.",
+  "floor_3F": "Tầng ba: bếp và phòng ăn gia đình, phòng thờ, phòng ngủ và phòng tiếp khách.",
+  "floor_PHL": "Tầng thượng: nhà kính trên mái, nơi ngắm toàn cảnh thành phố.",
+  "s01": "Nằm ở một góc ngã tư, LightHouse nổi bật giữa dãy phố như một ngọn hải đăng. Hệ khung thép sơn đỏ uốn cong ôm lấy các tầng kính, và khép lại bằng nhà kính trên mái.",
+  "s02": "Nhìn thẳng từ phía trước, bạn thấy rõ cách các tầng xếp chồng lên nhau, với những ban công và mảng xanh vươn ra khỏi khối nhà. Mỗi tầng mang một chức năng riêng, nhưng cùng chung một ngôn ngữ vật liệu.",
+  "s03": "Ở góc nhìn bên kia ngã tư, công trình mở ra với nhịp sống đường phố. Những mảng kính lớn giúp ánh sáng tự nhiên đi sâu vào bên trong suốt cả ngày.",
+  "s04": "Đây là khu sân hiên, nơi bức tường cây xanh thẳng đứng và cầu thang bê tông tạo nên một khoảng nghỉ mát giữa công trình. Một nơi để khách dừng chân, ngồi lại giữa màu xanh.",
+  "s05": "Chúng ta xuống tầng hầm một, khu nhà hàng. Ngay cạnh lối đi là khoảng sân trong trồng cây nhiệt đới, đưa ánh sáng và màu xanh xuống tận tầng hầm. Bàn gỗ tròn và ghế khung thép mảnh tạo cảm giác nhẹ nhàng, thoải mái.",
+  "s06": "Không gian ăn chính được bố trí linh hoạt, với bàn nhóm, ghế sofa và những góc ngồi riêng. Trần bê tông thô, đèn ray và hệ cửa khung đỏ tạo nên chất công nghiệp nhưng vẫn ấm áp.",
+  "s07": "Dọc theo bức tường gạch trần là quầy bar dài với ghế cao, phù hợp cho khách đi một mình hoặc những cuộc hẹn ngắn. Gạch, gỗ và thép được giữ nguyên chất liệu, tạo chiều sâu cho không gian.",
+  "s08": "Khu vệ sinh tầng hầm được xử lý tinh tế: tường gạch thô đối lập với mảng tường xanh rêu, lavabo đặt trên tủ gỗ cùng gương và đèn chiếu sáng dịu.",
+  "s09": "Lên tầng một, bạn bước vào quán cà phê với quầy bar thông tầng. Quầy bar bo cong ốp vật liệu xanh đồng là tâm điểm, bao quanh bởi hệ cửa kính khung đỏ cao vút.",
+  "s10": "Từ góc này, khoảng thông tầng nối tầng một với tầng lửng phía trên. Những vòng đèn treo và cầu thang cạnh quầy bar dẫn ánh mắt đi lên theo chiều cao không gian.",
+  "s11": "Góc lounge với sofa da nâu đặt cạnh mảng tường gạch, phía trên là những chiếc đèn treo màu đỏ nổi bật. Đây là chỗ ngồi thư thái nhất của tầng một.",
+  "s12": "Tầng lửng là phòng ăn với dãy cửa vòm đặc trưng nhìn ra phố. Bàn dài, ghế gỗ sáng màu và cây xanh tạo nên một không gian vừa trang trọng vừa gần gũi.",
+  "s13": "Từ tầng hai trở lên là không gian ở. Hành lang được giữ tối giản với mảng ốp gỗ sáng màu, cửa trắng và sàn gỗ tối, dẫn vào từng phòng riêng.",
+  "s14": "Phòng ngủ chính có giường đôi lớn, góc sofa và bàn làm việc nhỏ. Cửa kính lớn mở tầm nhìn ra bên ngoài, trong khi mảng ốp gỗ phía sau mang lại cảm giác ấm và yên tĩnh.",
+  "s15": "Đây là phòng tắm riêng, với bồn tắm, quầy lavabo dài và tường ốp gạch sáng màu. Thiết kế gọn gàng giúp không gian luôn sáng và thoáng.",
+  "s16": "Ở góc khác, khu tắm đứng được tách bằng vách kính trong suốt, bên cạnh là bồn cầu treo tường. Bề mặt đá và gạch nhạt màu giữ cho căn phòng luôn sạch sẽ, hiện đại.",
+  "s17": "Phòng ngủ thứ hai có hệ tủ gỗ âm tường cao kín trần, giường thấp và bàn làm việc. Bảng màu gỗ, xám và trắng tạo cảm giác thư giãn.",
+  "s18": "Phòng đọc sách với kệ sách cao kín tường, bàn làm việc và ghế thư giãn. Cửa kính nhìn ra hệ khung thép đỏ, nhắc lại ngôn ngữ chung của toàn công trình.",
+  "s19": "Khu pantry và giặt sấy được bố trí gọn trong một góc sáng, với máy giặt, máy sấy, bồn rửa và tủ gỗ. Đầy đủ tiện nghi mà không chiếm nhiều diện tích.",
+  "s20": "Lên tầng ba, hành lang tiếp tục phong cách tối giản như tầng dưới, với hệ tủ gỗ âm tường và ánh sáng dịu.",
+  "s21": "Bếp và phòng ăn tầng ba là nơi sum họp của gia đình. Bàn ăn gỗ dài với ghế đen, phía sau là bếp mở, kệ trang trí và những bức tranh nhỏ trên tường.",
+  "s22": "Phòng thờ được đặt ở vị trí yên tĩnh và trang trọng. Bàn thờ gỗ cùng vách chắn hoa văn tạo nên một không gian tôn nghiêm và ấm cúng.",
+  "s23": "Phòng ngủ tầng ba có giường lớn, hệ tủ và kệ gỗ kết hợp tivi, cùng hệ đèn ray chiếu điểm trên trần.",
+  "s24": "Một góc khác là chỗ đọc sách với ghế lounge cổ điển, chậu cây xanh lớn và kệ gỗ mở. Mảng kính cong đón ánh sáng tự nhiên vào phòng.",
+  "s25": "Phòng rượu và tiếp khách với bàn đá lớn, tủ trưng bày rượu và màn hình trên tường. Một nơi lý tưởng để tiếp đãi bạn bè trong không khí riêng tư.",
+  "s26": "Phòng vệ sinh tầng ba gọn gàng, với tường đá hạt, lavabo đặt trên tủ gỗ và gương tròn.",
+  "s27": "Phòng tắm tầng ba có khu tắm đứng tách bằng vách kính, gương bầu dục và gạch ốp tông kem ấm.",
+  "s28": "Và đây là điểm nhấn trên cùng: nhà kính trên mái. Mái kính khung thép cho ánh sáng tràn ngập, bên dưới là quán cà phê với ghế bành, bàn gỗ tròn, quầy bar và rất nhiều cây xanh.",
+  "s29": "Từ hiên tầng thượng, bạn có thể nhìn xuyên qua nhà kính và ngắm toàn cảnh thành phố. Khi trời tối, đây chính là ngọn đèn của LightHouse.",
+  "s30": "Cuối cùng là mặt cắt phối cảnh, bóc tách toàn bộ công trình từ tầng hầm đến nhà kính trên mái. Mỗi tầng một chức năng, nối với nhau bằng cầu thang và khoảng thông tầng.",
+  "explode": "Mô hình đang được tách lớp theo từng tầng, từ tầng hầm lên đến mái. Bạn có thể kéo thanh trượt để điều chỉnh độ tách.",
+  "build": "Đây là chế độ mô phỏng thi công. Công trình được lắp ghép từng bước theo tiến độ, từ kết cấu tầng hầm, tầng một, lên dần đến mái, rồi đến tường, cửa kính, hoàn thiện và nội thất. Bấm nút phát để xem, hoặc kéo thanh thời gian.",
+  "build_done": "Hoàn thành! Tổng thời gian thi công tham khảo khoảng hai trăm tám mươi tư ngày. LightHouse đã sẵn sàng đón khách.",
+  "section": "Chế độ mặt cắt. Kéo thanh trượt để cắt mô hình theo cao độ, bạn sẽ nhìn thấy mặt bằng bố trí bên trong như bản vẽ.",
+  "color": "Mô hình đang được tô màu theo nhóm cấu kiện. Mỗi màu là một nhóm, giống bảng chú thích ở bên trái. Bấm lại để trở về màu vật liệu thật.",
+  "boq": "Đây là bảng khối lượng và dự toán tham khảo, đo trực tiếp từ mô hình. Bấm vào một dòng để xem các cấu kiện tương ứng trên mô hình. Đơn giá chỉ mang tính tham khảo, bạn có thể sửa trực tiếp trong bảng.",
+  "exterior": "Đây là toàn cảnh bên ngoài công trình, với hệ khung thép đỏ, các tầng kính và nhà kính trên mái.",
+  "isolate": "Đã cô lập cấu kiện đang chọn. Bấm Hiện tất cả để quay lại toàn bộ mô hình.",
+  "ms5": "Tuyệt vời, bạn đã bắt đầu hành trình khám phá. Còn rất nhiều điều thú vị phía trước!",
+  "ms25": "Bạn đã khám phá được một phần tư các loại cấu kiện. Giỏi lắm!",
+  "ms50": "Một nửa chặng đường rồi! Bạn đang hiểu công trình này còn hơn cả nhiều người trong đội thi công đấy.",
+  "ms75": "Ba phần tư rồi! Chỉ còn vài loại cấu kiện nữa thôi, cố lên!",
+  "ms100": "Xin chúc mừng! Bạn đã khám phá toàn bộ các loại cấu kiện. Bạn chính là chuyên gia của LightHouse!",
+  "tip1": "Bạn có biết? Bấm phím E để tách lớp mô hình theo tầng, bấm lại để ghép lại.",
+  "tip2": "Thử chuyển sang ban đêm bằng nút mặt trăng, để xem đèn trong công trình sáng lên nhé.",
+  "tip3": "Bấm nút mô phỏng thi công để xem công trình được lắp ghép từ tầng hầm lên đến mái.",
+  "tip4": "Mỗi cấu kiện đều có bản vẽ chi tiết. Bấm vào vật thể, rồi chọn In bản vẽ để xuất khổ giấy A3.",
+  "tip5": "Bảng khối lượng có thể xuất ra file Excel để gửi cho bộ phận dự toán.",
+  "tip6": "Chọn một không gian ở danh sách bên trái để xem ảnh render đẹp như thật của nơi đó."
+ },
+ "tips": [
+  "tip1",
+  "tip2",
+  "tip3",
+  "tip4",
+  "tip5",
+  "tip6"
+ ]
+}

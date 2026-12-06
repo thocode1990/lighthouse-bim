@@ -1,0 +1,97 @@
+{
+ "Per.01": [
+  "renders/01_Per.01.jpg",
+  "renders/01_Per.01__2.jpg"
+ ],
+ "Per.02": [
+  "renders/02_Per.02.jpg"
+ ],
+ "Per.03": [
+  "renders/03_Per.03.jpg"
+ ],
+ "Terrace.01": [
+  "renders/04_Terrace.01.jpg"
+ ],
+ "B1F_Restaurant.01": [
+  "renders/05_B1F_Restaurant.01.jpg"
+ ],
+ "B1F_Restaurant.03": [
+  "renders/06_B1F_Restaurant.03.jpg"
+ ],
+ "B1F_Restaurant.05": [
+  "renders/07_B1F_Restaurant.05.jpg"
+ ],
+ "B1F_Toilet": [
+  "renders/08_B1F_Toilet.jpg"
+ ],
+ "1F.01": [
+  "renders/09_1F.01.jpg"
+ ],
+ "1F.02": [
+  "renders/10_1F.02.jpg"
+ ],
+ "1F.03": [
+  "renders/11_1F.03.jpg"
+ ],
+ "Mezz.01": [
+  "renders/12_Mezz.01.jpg"
+ ],
+ "2F_Corridor": [
+  "renders/13_2F_Corridor.jpg"
+ ],
+ "2F_MB.01": [
+  "renders/14_2F_MB.01.jpg"
+ ],
+ "2F_PR.01": [
+  "renders/15_2F_PR.01.jpg"
+ ],
+ "2F_P R.02": [
+  "renders/16_2F_P_R.02.jpg"
+ ],
+ "2F_BR01": [
+  "renders/17_2F_BR01.jpg",
+  "renders/17_2F_BR01__2.jpg"
+ ],
+ "2F_Studyroom": [
+  "renders/18_2F_Studyroom.jpg",
+  "renders/18_2F_Studyroom__2.jpg",
+  "renders/18_2F_Studyroom__3.jpg"
+ ],
+ "2F_Pantry.01": [
+  "renders/19_2F_Pantry.01.jpg"
+ ],
+ "3F_Corridor": [
+  "renders/20_3F_Corridor.jpg"
+ ],
+ "3F_DK.01": [
+  "renders/21_3F_DK.01.jpg"
+ ],
+ "3F_Prayer Room": [
+  "renders/22_3F_Prayer_Room.jpg"
+ ],
+ "3F_BR.01": [
+  "renders/23_3F_BR.01.jpg",
+  "renders/23_3F_BR.01__2.jpg"
+ ],
+ "3F_BR.02": [
+  "renders/24_3F_BR.02.jpg"
+ ],
+ "3F_WR.01": [
+  "renders/25_3F_WR.01.jpg"
+ ],
+ "3F_Toilet": [
+  "renders/26_3F_Toilet.jpg"
+ ],
+ "3F_Bathroom": [
+  "renders/27_3F_Bathroom.jpg"
+ ],
+ "PHL.01": [
+  "renders/28_PHL.01.jpg"
+ ],
+ "PHL.02": [
+  "renders/29_PHL.02.jpg"
+ ],
+ "SEC A-A": [
+  "renders/30_SEC_A-A.jpg"
+ ]
+}

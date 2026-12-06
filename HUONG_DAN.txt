@@ -1,0 +1,104 @@
+LIGHTHOUSE · MÔ HÌNH BIM TƯƠNG TÁC CÓ THUYẾT MINH
+==================================================
+(làm theo đầy đủ tính năng của bản mẫu Brasserie Hon Thom + ảnh render từng phòng)
+
+Cần: Python 3.10+ (python.org, tick "Add Python to PATH"). Trình duyệt Edge / Chrome bản mới.
+
+
+1. XEM NGAY
+-----------
+Bấm đúp CHAY_WEB.bat → trình duyệt mở http://localhost:8080 → "Bắt đầu khám phá".
+Điện thoại / máy yếu: tự dùng BẢN NHẸ (model\lite: 1,7 triệu tam giác, ~70 lần vẽ, ~12 MB, texture nhỏ)
+thay cho bản đầy đủ (9,3 triệu tam giác, ~2.400 lần vẽ, ~95 MB). Giao diện tự thu gọn: nút ☰ mở danh sách,
+bảng thông tin trượt từ dưới lên, lớp cây xanh tắt sẵn (bật lại ở tab Cấu kiện).
+Nút HD / Lite trên thanh công cụ để chuyển qua lại (hoặc thêm ?full=1 / ?lite=1 vào địa chỉ).
+Mẹo: khi đưa lên mạng, điện thoại chỉ tải bản nhẹ nên mở nhanh hơn nhiều.
+(Không mở trực tiếp index.html – trình duyệt chặn tải mô hình từ file cục bộ.)
+
+
+2. TÍNH NĂNG
+------------
+ 🏠 Toàn cảnh        bay về góc nhìn tổng thể
+ 👆 Di chuột         tô sáng vật thể + tên, mã, kích thước + giọng giới thiệu
+ 🖱️ Bấm vật thể      TỰ HIỆN KÍCH THƯỚC (đường kích thước mm trên mô hình) + bảng thông tin:
+                     vật liệu, diện tích, thể tích, giai đoạn thi công, số cấu kiện cùng loại
+                     → 🔊 Nghe lại · 🎯 Cô lập · 🔍 Phóng tới · 🔁 Cùng loại · 🖨️ In bản vẽ A3 · ⬇️ SVG
+ Bấm đúp            bay tới vật thể
+ 💥 Tách lớp (E)     tách các tầng theo chiều cao, thanh trượt điều chỉnh độ tách
+ 🏗️ Thi công (B)     MÔ PHỎNG LẮP GHÉP theo tiến độ 284 ngày (tham khảo), 15 giai đoạn:
+                     kết cấu hầm → khung thép tầng 1 → lửng → tầng 2 → tầng 3 → thượng → mái & nhà kính
+                     → tường → cửa kính & khung đỏ → lan can → trần & đèn → vệ sinh & đồ gỗ → nội thất → cây xanh
+                     Mỗi cấu kiện "rơi" vào vị trí và sáng lên khi lắp; có giọng đọc từng giai đoạn,
+                     biểu đồ Gantt (bấm để nhảy), thanh thời gian, tốc độ 1×–8×.
+ ✂️ Mặt cắt (X)      cắt ngang theo cao độ bằng thanh trượt; nút tầng dưới đáy cắt nhanh từng tầng
+ 🎨 Tô màu (K)       tô màu theo 15 nhóm cấu kiện (bảng màu ở tab Cấu kiện)
+ 🚶 Đi bộ (G)        W A S D / mũi tên, kéo chuột để nhìn, Shift chạy, Q/E lên xuống
+ 🎬 Tham quan        30 không gian, mỗi nơi: bay tới → thuyết minh → ảnh render
+ 📋 BOQ (Q)          1.314 hạng mục khối lượng đo từ mô hình + đơn giá tham khảo (sửa trực tiếp,
+                     tự lưu), bấm dòng để thấy cấu kiện trên mô hình, xuất Excel (CSV), in
+ 🖼️ Render           thư viện 35 ảnh render; tab Không gian: bấm phòng → ảnh render của phòng đó
+ Tab Cấu kiện        tìm kiếm theo mã / tên / tầng; cô lập hoặc ẩn từng nhóm (👁)
+ 🌙 / ☀️ Giờ          ngày – đêm (đèn bật sáng), thanh giờ trong ngày đổi hướng nắng
+ ⛅ Bóng đổ           bật khi dùng card đồ hoạ mạnh
+ 🏆 Khám phá         đếm số loại cấu kiện đã xem, có lời khen ở các mốc 5–25–50–75–100%
+ Mẹo                 cứ khoảng 75 giây rảnh, giọng đọc gợi ý một tính năng
+
+
+3. GIỌNG ĐỌC THUYẾT MINH (ĐÃ CÓ SẴN 1.498 ĐOẠN)
+-----------------------------------------------
+Đã tạo sẵn bằng giọng nữ tiếng Việt (Piper vi_VN, chạy ngoại tuyến): lời chào, hướng dẫn,
+30 không gian, 7 tầng, 15 nhóm, 15 giai đoạn thi công, giới thiệu khi rê chuột, và lời đọc
+kích thước – vật liệu – số lượng cho TỪNG LOẠI trong 1.314 loại cấu kiện.
+
+Sửa lời: mở data\kich_ban.json (Notepad, lưu UTF-8), sửa mục "lines", rồi:
+ • TAO_GIONG_OFFLINE.bat  – giọng như hiện tại, không cần Internet, chạy trên máy (lần đầu tự tải
+                             mô hình giọng ~65 MB). Chỉ câu bị sửa mới được tạo lại.
+ • TAO_GIONG_DOC.bat      – giọng Microsoft HoaiMy (Edge TTS, cần Internet), tự nhiên hơn nữa;
+   TAO_GIONG_NAM.bat      – giọng nam NamMinh.
+ • Giọng tự thu / AI riêng: py tools\tao_giong_doc.py --xuat-txt rồi --nhap <thư mục>
+
+
+3b. TIẾNG NHẬT (日本語)
+-----------------------
+Nút 🇯🇵 日本語 trên thanh công cụ chuyển toàn bộ giao diện, dữ liệu BIM, BOQ, bản vẽ và lời thoại
+sang tiếng Nhật (bấm 🇻🇳 VI để quay lại; cũng mở được bằng địa chỉ ...?lang=ja).
+ • Đã có sẵn 184 đoạn thoại tiếng Nhật (giọng nữ Kokoro jf_alpha): lời chào, hướng dẫn, 30 không gian,
+   tầng, nhóm, 15 giai đoạn thi công, rê chuột.
+ • 1.314 câu đọc chi tiết từng loại cấu kiện bằng tiếng Nhật: chạy TAO_GIONG_NHAT.bat trên máy bạn
+   (CPU mất khoảng 1–2 giờ; có card NVIDIA thì cài thêm onnxruntime-gpu sẽ nhanh hơn nhiều),
+   hoặc TAO_GIONG_NHAT_EDGE.bat (giọng Microsoft Nanami, cần Internet, nhanh). Trong lúc chưa có,
+   các câu này được đọc bằng giọng tiếng Nhật của trình duyệt.
+ • Sửa lời thoại tiếng Nhật: data\kich_ban_ja.json · bản dịch giao diện: data\i18n_ja.json
+
+
+4. ẢNH RENDER
+-------------
+35 ảnh đã gắn cho 30 không gian. Thêm/đổi: đặt tên theo số Scene (5.jpg, phương án phụ 5B.jpg,
+17.B.jpg, 18c.png …), kéo thả thư mục ảnh vào NAP_RENDER.bat.
+
+
+5. NHẠC NỀN
+-----------
+audio\music.mp3: ambient piano ~3 phút lặp liền mạch (không bản quyền), tự nhỏ lại khi có giọng.
+ • TAO_NHAC_NHANH.bat – tạo biến thể khác (cần ffmpeg).
+ • TAO_NHAC_ACESTEP.bat – nhạc AI trên GPU (16 GB VRAM đủ). Mở http://127.0.0.1:7865, điền
+   Tags: ambient, lo-fi, warm piano, soft synth pads, chill lounge, elegant, 75 bpm, instrumental
+   Lyrics: [instrumental] · Duration: 180 → tải file về, đổi tên music.mp3, chép vào audio\.
+   (Bước này chưa được chạy thử trên Windows.)
+
+
+6. CẬP NHẬT KHI SỬA FILE SKETCHUP
+---------------------------------
+ 1. SketchUp: Extensions → Xuất JSON cho Web 3D.
+ 2. Kéo thả thư mục <tên>_web3d vào CAP_NHAT_MO_HINH.bat (khoảng 1 phút, không cần Node.js).
+ 3. Chạy TAO_GIONG_OFFLINE.bat để đọc các câu mới.
+Ghi chú phân loại: nhóm cấu kiện được đoán theo Tag, tên Component và kích thước. Tên chung chung
+(Group#…, Component…) có thể bị đoán sai (vd quầy chữ L thành "Giường"). Đặt Tag/tên rõ ràng trong
+SketchUp (vd "Ghế ăn", "Tủ bếp", tag 08_FUR) thì lần xuất sau sẽ chính xác hơn.
+Đơn giá BOQ và tiến độ chỉ là tham khảo – cần kiểm tra trước khi dùng cho hợp đồng.
+
+
+7. ĐƯA LÊN MẠNG
+---------------
+Tải các mục: index.html, app.js, lib, model, data, audio, renders, scenes, thumbs lên GitHub Pages /
+Netlify / hosting riêng (mọi file < 25 MB). Không cần tools, renders_goc và các file .bat.
